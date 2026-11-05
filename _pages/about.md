@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I am currently a second-year PH.D. student at Institute for Artificial Intelligence, Peking University (PKU), supervised by [Prof. Meng Li](https://www.ai.pku.edu.cn/info/1158/2309.htm). Pior to that, I received the B.S. degree from Peking University (PKU) in 2024, supervised by [Prof. Meng Li](https://www.ai.pku.edu.cn/info/1158/2309.htm). My current research interests primarily focus on the **Efficient Embodied AI Algorithm & System, Efficient LLM Inference, and Edge Computing.** 
+Hi, I am currently a third-year PH.D. student at Institute for Artificial Intelligence, Peking University (PKU), supervised by [Prof. Meng Li](https://www.ai.pku.edu.cn/info/1158/2309.htm). Pior to that, I received the B.S. degree from Peking University (PKU) in 2024, supervised by [Prof. Meng Li](https://www.ai.pku.edu.cn/info/1158/2309.htm). My current research interests primarily focus on the **Efficient Embodied AI Algorithm & System, Efficient LLM Inference, and Edge Computing.** 
 
 My resume is available here: [[EN](/files/Clean_Resume_YZB.pdf)] 😊 Kind tip: the resume may not always reflect the latest updates; this homepage contains the most recent information.
 
