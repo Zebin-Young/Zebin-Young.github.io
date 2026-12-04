@@ -20,10 +20,20 @@ My resume is available here: [[EN](/files/Clean_Resume_YZB.pdf)] 😊 Kind tip: 
 - [2020.09-2024.06] B.S., School of Electronic Engineering and Computer Science, Peking University (PKU) **(with Honors)**
 
 
+<span class='anchor' id='internships'></span>
+
 # 🤝 Research Internships & Collaborations
 **PrimeBot, Beijing, China** · *Mar. 2026 - Jun. 2026*<br>
 Advised by Jiafeng Xu and Hao Dong.<br>
 Edge deployment and inference optimization for VLA models. Research output: **EagleVLA [1]**.
+
+**PsiBot, Beijing, China** · *Jan. 2026 - Dec. 2026*<br>
+Project-based collaboration, advised by Yaodong Yang.<br>
+Deployed EagleVLA-Edge on PsiBot’s robot platform, covering **40+ task categories** end-to-end on a single machine [1].
+
+**X Square Robot, Shenzhen, China** · *Sept. 2026 - Dec. 2026*<br>
+Project-based collaboration, advised by Lufang Chen.<br>
+Designed a stable control scheme for X Square’s robot platform, reaching a **93.9% long-horizon task success rate**. Research output: **F2S-VLA (Under review)**.
 
 **Shenzhen Institute of Artificial Intelligence and Robotics for Society (AIRS), Shenzhen, China** · *Sept. 2024 - Sept. 2025*<br>
 Advised by Bo Yu and Shaoshan Liu.<br>
@@ -68,12 +78,13 @@ Long-horizon robot navigation and planning optimization. Research outputs: **Eff
 
 
 # 🎖 Honors and Awards
-- <span style="color:red">[2026] National Scholarship (Ph.D Students)</span>
-- [2024] Outstanding Graduates at Peking University
-- [2023] UBIQUANT scholarship
-- [2023] Merit Student Scholarship
-- [2022] Lee Wai Wing scholarship
-- [2022] Merit Student Scholarship
+- <span style="color:red">[2026.09] National Scholarship (Ph.D Students)</span>
+- [2026.09] Merit Student
+- [2024.07] Outstanding Graduates at Peking University
+- [2023.09] Merit Student
+- [2023.12] UBIQUANT scholarship
+- [2022.09] Merit Student
+- [2022.12] Lee Wai Wing scholarship
 
 # 🏆 Competition Awards
 - [2022] First Prize, The 13th Chinese Mathematics Competitions (CMC)
