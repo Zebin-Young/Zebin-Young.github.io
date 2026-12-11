@@ -12,7 +12,7 @@ redirect_from:
 
 Hi, I am currently a third-year PH.D. student at Institute for Artificial Intelligence, Peking University (PKU), supervised by [Prof. Meng Li](https://www.ai.pku.edu.cn/info/1158/2309.htm). Pior to that, I received the B.S. degree from Peking University (PKU) in 2024, supervised by [Prof. Meng Li](https://www.ai.pku.edu.cn/info/1158/2309.htm). My current research interests primarily focus on the **Efficient Embodied AI Algorithm & System, Efficient LLM Inference, and Edge Computing.** 
 
-My resume is available here: [[EN](/files/Clean_Resume_YZB.pdf)] 😊 Kind tip: the resume may not always reflect the latest updates; this homepage contains the most recent information.
+Curriculum vitae · [English](/files/Clean_Resume_YZB.pdf) · [中文](/files/CV_Zebin_Yang_CN.pdf)
 
 
 # 📖 Educations
