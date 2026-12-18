@@ -23,13 +23,9 @@ Curriculum vitae · [中文](/files/CV_Zebin_Yang_CN.pdf) · [English](/files/Cl
 <span class='anchor' id='internships'></span>
 
 # 🤝 Research Internships & Collaborations
-**PrimeBot, Beijing, China** · *Mar. 2026 - Jun. 2026*<br>
+**PrimeBot, Beijing, China** · *Mar. 2026 - Sept. 2026*<br>
 Advised by Jiafeng Xu and Hao Dong.<br>
 Edge deployment and inference optimization for VLA models. Research output: **EagleVLA [1]**.
-
-**PsiBot, Beijing, China** · *Jan. 2026 - Dec. 2026*<br>
-Project-based collaboration, advised by Yaodong Yang.<br>
-Deployed EagleVLA-Edge on PsiBot’s robot platform, covering **40+ task categories** end-to-end on a single machine [1].
 
 **X Square Robot, Shenzhen, China** · *Sept. 2026 - Dec. 2026*<br>
 Project-based collaboration, advised by Lufang Chen.<br>
