@@ -37,6 +37,7 @@ Long-horizon robot navigation and planning optimization. Research outputs: **Eff
 
 
 # 🔥 News
+- 🎉 [2026] I was awarded the Maxscend Scholarship (卓胜微奖学金)!
 - 🎉 [2026.9] I was awarded the National Scholarship (Ph.D Students)!
 - 🎉 [2026.9.5] Our paper EagleVLA is accepted by CoRL 2026 (**Spotlight**, Top 4.4%)!
 - 🎉 [2026.2.23] Our paper KEEP is accepted by DAC 2026!
@@ -74,6 +75,7 @@ Long-horizon robot navigation and planning optimization. Research outputs: **Eff
 
 
 # 🎖 Honors and Awards
+- [2026] Maxscend Scholarship (卓胜微奖学金)
 - <span style="color:red">[2026.09] National Scholarship (Ph.D Students)</span>
 - [2026.09] Merit Student
 - [2024.07] Outstanding Graduates at Peking University
